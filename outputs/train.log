@@ -1,0 +1,39 @@
+Using device: cuda:0
+Epoch 01/15 | train 6.2327 | val 5.9497 | lr 9.89e-04 | 10.5s
+  saved best checkpoint (val_loss=5.9497)
+Epoch 02/15 | train 5.9018 | val 5.7062 | lr 9.57e-04 | 9.1s
+  saved best checkpoint (val_loss=5.7062)
+Epoch 03/15 | train 5.6940 | val 5.5286 | lr 9.05e-04 | 9.4s
+  saved best checkpoint (val_loss=5.5286)
+Epoch 04/15 | train 5.5766 | val 5.4355 | lr 8.35e-04 | 9.4s
+  saved best checkpoint (val_loss=5.4355)
+Epoch 05/15 | train 5.5019 | val 5.3620 | lr 7.50e-04 | 9.2s
+  saved best checkpoint (val_loss=5.3620)
+  demo: 湖光秋月两相和 -> 湖光秋月两相和，一夜风吹一夜春。
+Epoch 06/15 | train 5.4476 | val 5.3081 | lr 6.55e-04 | 9.2s
+  saved best checkpoint (val_loss=5.3081)
+Epoch 07/15 | train 5.4039 | val 5.2657 | lr 5.52e-04 | 9.2s
+  saved best checkpoint (val_loss=5.2657)
+Epoch 08/15 | train 5.3707 | val 5.2342 | lr 4.48e-04 | 9.2s
+  saved best checkpoint (val_loss=5.2342)
+Epoch 09/15 | train 5.3429 | val 5.2092 | lr 3.45e-04 | 9.3s
+  saved best checkpoint (val_loss=5.2092)
+Epoch 10/15 | train 5.3213 | val 5.1891 | lr 2.50e-04 | 9.1s
+  saved best checkpoint (val_loss=5.1891)
+  demo: 湖光秋月两相和 -> 湖光秋月两相和，一片风光一夜愁。
+Epoch 11/15 | train 5.3044 | val 5.1740 | lr 1.65e-04 | 9.2s
+  saved best checkpoint (val_loss=5.1740)
+Epoch 12/15 | train 5.2920 | val 5.1637 | lr 9.55e-05 | 9.3s
+  saved best checkpoint (val_loss=5.1637)
+Epoch 13/15 | train 5.2836 | val 5.1598 | lr 4.32e-05 | 8.9s
+  saved best checkpoint (val_loss=5.1598)
+Epoch 14/15 | train 5.2779 | val 5.1588 | lr 1.09e-05 | 9.1s
+  saved best checkpoint (val_loss=5.1588)
+Epoch 15/15 | train 5.2754 | val 5.1543 | lr 0.00e+00 | 8.9s
+  saved best checkpoint (val_loss=5.1543)
+  demo: 湖光秋月两相和 -> 湖光秋月两相和，一片花前一片花。
+
+Final samples:
+湖光秋月两相和 -> 湖光秋月两相和，一片花前一片花。
+春眠不觉晓 -> 春眠不觉晓花，不见春风吹。
+床前明月光 -> 床前明月光明，一夜一枝花。
